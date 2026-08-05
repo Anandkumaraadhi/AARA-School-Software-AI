@@ -141,7 +141,7 @@ export default function TopBar({ onMenuClick, onToggleCollapse }: TopBarProps) {
                     ].map((m, i) => (
                       <div key={i} className="p-3 hover:bg-slate-50 cursor-pointer transition-colors border-b border-slate-50 last:border-0">
                         <div className="flex items-start gap-3">
-                          <div className="w-10 h-10 rounded-full bg-gradient-to-br from-blue-400 to-purple-500 flex items-center justify-center text-white text-xs font-semibold flex-shrink-0">
+                          <div className="w-10 h-10 rounded-full bg-blue-500 flex items-center justify-center text-white text-xs font-semibold flex-shrink-0">
                             {m.avatar}
                           </div>
                           <div className="flex-1 min-w-0">
@@ -226,7 +226,7 @@ export default function TopBar({ onMenuClick, onToggleCollapse }: TopBarProps) {
                 <div className="text-sm font-semibold text-slate-900 leading-tight">{user?.name.split(' ').slice(-2).join(' ')}</div>
                 <div className="text-[11px] text-slate-500 leading-tight">{user?.roleDisplay}</div>
               </div>
-              <div className="w-9 h-9 rounded-xl bg-gradient-to-br from-blue-500 to-purple-600 flex items-center justify-center text-white text-sm font-bold shadow-md shadow-blue-200">
+              <div className="w-9 h-9 rounded-xl bg-blue-500 flex items-center justify-center text-white text-sm font-bold shadow-md shadow-blue-200">
                 {user?.name.split(' ').map(n => n[0]).join('').slice(0, 2)}
               </div>
               <ChevronDown size={16} className="text-slate-400 hidden lg:block" />
@@ -239,7 +239,7 @@ export default function TopBar({ onMenuClick, onToggleCollapse }: TopBarProps) {
                   exit={{ opacity: 0, y: 8 }}
                   className="absolute right-0 top-full mt-2 w-64 bg-white rounded-xl shadow-soft-lg border border-slate-200/60 overflow-hidden"
                 >
-                  <div className="p-4 bg-gradient-to-br from-blue-500 to-purple-600 text-white">
+                  <div className="p-4 bg-blue-500 text-white">
                     <div className="flex items-center gap-3">
                       <div className="w-12 h-12 rounded-xl bg-white/20 backdrop-blur flex items-center justify-center text-lg font-bold">
                         {user?.name.split(' ').map(n => n[0]).join('').slice(0, 2)}

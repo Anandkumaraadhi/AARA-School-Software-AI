@@ -100,7 +100,7 @@ export default function ReportGenerator() {
         subtitle="Generate comprehensive, personalized report cards with AI-powered insights."
         actions={
           report && (
-            <button className="inline-flex items-center gap-2 px-4 py-2 text-sm font-semibold text-white bg-gradient-to-r from-blue-600 to-purple-600 rounded-xl shadow-md shadow-blue-200">
+            <button className="inline-flex items-center gap-2 px-4 py-2 text-sm font-semibold text-white bg-blue-500 rounded-xl shadow-md shadow-blue-200">
               <Download size={15} />
               Download PDF
             </button>
@@ -158,7 +158,7 @@ export default function ReportGenerator() {
             <button
               onClick={generateReport}
               disabled={generating}
-              className="w-full py-2.5 bg-gradient-to-r from-blue-600 to-purple-600 text-white font-semibold rounded-xl shadow-md shadow-blue-200 hover:shadow-lg transition-all flex items-center justify-center gap-2 disabled:opacity-70"
+              className="w-full py-2.5 bg-blue-500 text-white font-semibold rounded-xl shadow-md shadow-blue-200 hover:shadow-lg transition-all flex items-center justify-center gap-2 disabled:opacity-70"
             >
               {generating ? (
                 <>
@@ -183,7 +183,7 @@ export default function ReportGenerator() {
             <motion.div
               animate={{ rotate: 360, scale: [1, 1.1, 1] }}
               transition={{ rotate: { duration: 2, repeat: Infinity, ease: 'linear' }, scale: { duration: 1, repeat: Infinity } }}
-              className="w-16 h-16 rounded-2xl bg-gradient-to-br from-blue-500 to-purple-600 flex items-center justify-center mb-4 shadow-lg shadow-blue-200"
+              className="w-16 h-16 rounded-2xl bg-blue-500 flex items-center justify-center mb-4 shadow-lg shadow-blue-200"
             >
               <FileText size={30} className="text-white" />
             </motion.div>
@@ -215,7 +215,7 @@ export default function ReportGenerator() {
         >
           {/* Header Card */}
           <Card noPadding>
-            <div className="bg-gradient-to-r from-blue-600 to-purple-600 p-6 text-white rounded-t-2xl">
+            <div className="bg-blue-500 p-6 text-white rounded-t-2xl">
               <div className="flex flex-col md:flex-row items-start md:items-center justify-between gap-4">
                 <div className="flex items-center gap-4">
                   <div className="w-16 h-16 rounded-2xl bg-white/20 backdrop-blur flex items-center justify-center">
@@ -331,7 +331,7 @@ export default function ReportGenerator() {
                 "{report.teacherRemarks}"
               </p>
               <div className="mt-4 flex items-center gap-3">
-                <div className="w-10 h-10 rounded-full bg-gradient-to-br from-blue-500 to-purple-600 flex items-center justify-center text-white text-sm font-bold">
+                <div className="w-10 h-10 rounded-full bg-blue-500 flex items-center justify-center text-white text-sm font-bold">
                   MI
                 </div>
                 <div>
@@ -353,7 +353,7 @@ export default function ReportGenerator() {
                   transition={{ delay: i * 0.1 }}
                   className="flex items-start gap-3 p-3 rounded-xl bg-slate-50 hover:bg-blue-50 transition-colors"
                 >
-                  <div className="w-7 h-7 rounded-lg bg-gradient-to-br from-blue-500 to-purple-600 flex items-center justify-center flex-shrink-0 text-white text-xs font-bold">
+                  <div className="w-7 h-7 rounded-lg bg-blue-500 flex items-center justify-center flex-shrink-0 text-white text-xs font-bold">
                     {i + 1}
                   </div>
                   <div className="flex items-center gap-2">

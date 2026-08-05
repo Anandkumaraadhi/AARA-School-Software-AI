@@ -55,7 +55,7 @@ export default function Login() {
   return (
     <div className="min-h-screen bg-white flex">
       {/* Left side - Hero */}
-      <div className="hidden lg:flex lg:w-1/2 relative overflow-hidden bg-gradient-to-br from-slate-900 via-blue-900 to-purple-900">
+      <div className="hidden lg:flex lg:w-1/2 relative overflow-hidden bg-blue-400 via-blue-900 to-purple-900">
         {/* Animated background shapes */}
         <div className="absolute inset-0">
           <motion.div
@@ -96,7 +96,7 @@ export default function Login() {
                 <GraduationCap size={26} className="text-white" />
               </div>
               <div>
-                <h1 className="text-2xl font-bold text-white tracking-tight">AARA AI</h1>
+                <h1 className="text-2xl font-bold text-white tracking-tight"> AARA SMS</h1>
                 <p className="text-xs text-blue-200 font-medium uppercase tracking-wider">Learning Intelligence</p>
               </div>
             </motion.div>
@@ -185,11 +185,11 @@ export default function Login() {
             animate={{ opacity: 1, y: 0 }}
             className="lg:hidden flex items-center justify-center gap-3 mb-10"
           >
-            <div className="w-11 h-11 rounded-xl bg-gradient-to-br from-blue-500 to-purple-600 flex items-center justify-center shadow-lg shadow-blue-200">
+            <div className="w-11 h-11 rounded-xl bg-blue-500 flex items-center justify-center shadow-lg shadow-blue-200">
               <GraduationCap size={24} className="text-white" />
             </div>
             <div>
-              <h1 className="text-xl font-bold text-slate-900">AARA AI</h1>
+              <h1 className="text-xl font-bold text-slate-900">AARA SMS</h1>
               <p className="text-[10px] text-slate-500 font-medium uppercase tracking-wider">Learning Intelligence</p>
             </div>
           </motion.div>
@@ -283,7 +283,7 @@ export default function Login() {
               <button
                 type="submit"
                 disabled={isSubmitting}
-                className="w-full py-3 bg-gradient-to-r from-blue-600 to-purple-600 hover:from-blue-700 hover:to-purple-700 text-white font-semibold rounded-xl shadow-lg shadow-blue-200 hover:shadow-xl hover:shadow-blue-300 transition-all flex items-center justify-center gap-2 disabled:opacity-70 disabled:cursor-not-allowed"
+                className="w-full py-3 bg-blue-500 hover:from-blue-700 hover:to-purple-700 text-white font-semibold rounded-xl shadow-lg shadow-blue-200 hover:shadow-xl hover:shadow-blue-300 transition-all flex items-center justify-center gap-2 disabled:opacity-70 disabled:cursor-not-allowed"
               >
                 {isSubmitting ? (
                   <>

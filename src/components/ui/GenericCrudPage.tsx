@@ -108,7 +108,7 @@ export default function GenericCrudPage({ config }: GenericCrudPageProps) {
   const headerActions = (
     <button
       onClick={() => openModal()}
-      className="inline-flex items-center gap-2 px-4 py-2.5 text-sm font-semibold text-white bg-gradient-to-r from-blue-600 to-purple-600 rounded-xl shadow-md shadow-blue-200 hover:shadow-lg hover:shadow-blue-300 transition-all"
+      className="inline-flex items-center gap-2 px-4 py-2.5 text-sm font-semibold text-white bg-blue-500 rounded-xl shadow-md shadow-blue-200 hover:shadow-lg hover:shadow-blue-300 transition-all"
     >
       <Plus size={16} />
       Add New

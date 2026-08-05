@@ -92,10 +92,10 @@ function ProtectedRoute({ children }: { children: React.ReactNode }) {
     return (
       <div className="min-h-screen flex items-center justify-center bg-slate-50">
         <div className="flex flex-col items-center gap-4">
-          <div className="w-14 h-14 rounded-2xl bg-gradient-to-br from-blue-500 to-purple-600 flex items-center justify-center animate-pulse">
+          <div className="w-14 h-14 rounded-2xl bg-blue-500 flex items-center justify-center animate-pulse">
             <GraduationCap size={28} className="text-white" />
           </div>
-          <p className="text-slate-500 text-sm font-medium">Loading AARA AI...</p>
+          <p className="text-slate-500 text-sm font-medium">Loading AARA SMS...</p>
         </div>
       </div>
     );

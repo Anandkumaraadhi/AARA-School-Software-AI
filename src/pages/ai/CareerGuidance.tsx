@@ -102,7 +102,7 @@ export default function CareerGuidance() {
       {!analyzed && !analyzing && (
         <Card className="py-16">
           <div className="max-w-2xl mx-auto text-center">
-            <div className="w-20 h-20 rounded-2xl bg-gradient-to-br from-blue-500 to-purple-600 flex items-center justify-center mx-auto mb-6 shadow-lg shadow-blue-200">
+            <div className="w-20 h-20 rounded-2xl bg-blue-500 flex items-center justify-center mx-auto mb-6 shadow-lg shadow-blue-200">
               <Sparkles size={40} className="text-white" />
             </div>
             <h2 className="text-2xl font-bold text-slate-900 mb-3">Find Your Perfect Career Path</h2>
@@ -129,7 +129,7 @@ export default function CareerGuidance() {
             </div>
             <button
               onClick={startAnalysis}
-              className="inline-flex items-center gap-2 px-8 py-3.5 bg-gradient-to-r from-blue-600 to-purple-600 text-white font-semibold rounded-xl shadow-lg shadow-blue-200 hover:shadow-xl transition-all text-base"
+              className="inline-flex items-center gap-2 px-8 py-3.5 bg-blue-500 text-white font-semibold rounded-xl shadow-lg shadow-blue-200 hover:shadow-xl transition-all text-base"
             >
               <Sparkles size={18} />
               Start AI Career Analysis
@@ -144,7 +144,7 @@ export default function CareerGuidance() {
             <motion.div
               animate={{ scale: [1, 1.1, 1], rotate: [0, 5, -5, 0] }}
               transition={{ duration: 2, repeat: Infinity }}
-              className="w-16 h-16 rounded-2xl bg-gradient-to-br from-blue-500 to-purple-600 flex items-center justify-center mb-4 shadow-lg"
+              className="w-16 h-16 rounded-2xl bg-blue-500 flex items-center justify-center mb-4 shadow-lg"
             >
               <GraduationCap size={32} className="text-white" />
             </motion.div>
@@ -182,7 +182,7 @@ export default function CareerGuidance() {
           <motion.div
             initial={{ opacity: 0, y: 20 }}
             animate={{ opacity: 1, y: 0 }}
-            className="relative overflow-hidden bg-gradient-to-r from-blue-600 via-purple-600 to-indigo-600 rounded-2xl p-6 text-white shadow-xl shadow-blue-200"
+            className="relative overflow-hidden bg-blue-400 rounded-2xl p-6 text-white shadow-xl shadow-blue-200"
           >
             <div className="absolute inset-0 opacity-20">
               <div className="absolute top-0 right-0 w-64 h-64 bg-white rounded-full blur-3xl -translate-y-32 translate-x-32" />
@@ -327,32 +327,6 @@ export default function CareerGuidance() {
                     </div>
                   </Card>
 
-                  <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
-                    <Card title="Top Colleges" subtitle="Recommended institutions">
-                      <div className="space-y-2">
-                        {careerOptions[selectedCareer].colleges.map((c, i) => (
-                          <div key={i} className="flex items-center gap-3 p-2.5 rounded-lg hover:bg-slate-50 transition-colors">
-                            <Building2 size={14} className="text-blue-500 flex-shrink-0" />
-                            <span className="text-sm text-slate-700">{c}</span>
-                            {i < 2 && (
-                              <Star size={12} className="text-amber-400 ml-auto flex-shrink-0" />
-                            )}
-                          </div>
-                        ))}
-                      </div>
-                    </Card>
-
-                    <Card title="Available Scholarships" subtitle="Financial aid opportunities">
-                      <div className="space-y-2">
-                        {careerOptions[selectedCareer].scholarships.map((s, i) => (
-                          <div key={i} className="flex items-center gap-3 p-2.5 rounded-lg hover:bg-slate-50 transition-colors">
-                            <Award size={14} className="text-emerald-500 flex-shrink-0" />
-                            <span className="text-sm text-slate-700">{s}</span>
-                          </div>
-                        ))}
-                      </div>
-                    </Card>
-                  </div>
 
                   <Card title="Recommended Courses & Path" subtitle="Academic preparation roadmap">
                     <div className="space-y-2">

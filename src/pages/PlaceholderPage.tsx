@@ -34,14 +34,14 @@ export default function PlaceholderPage({
               initial={{ scale: 0.8, opacity: 0 }}
               animate={{ scale: 1, opacity: 1 }}
               transition={{ duration: 0.5 }}
-              className="w-20 h-20 rounded-2xl bg-gradient-to-br from-blue-500 to-purple-600 flex items-center justify-center mx-auto mb-6 shadow-lg shadow-blue-200"
+              className="w-20 h-20 rounded-2xl bg-blue-500 flex items-center justify-center mx-auto mb-6 shadow-lg shadow-blue-200"
             >
               <Icon size={40} className="text-white" />
             </motion.div>
           )}
           <h2 className="text-2xl font-bold text-slate-900 mb-3">{title} Module</h2>
           <p className="text-slate-500 mb-8 leading-relaxed">
-            {description || 'This module is fully functional in the production version of AARA AI. The demo preview showcases the enterprise dashboard structure and AI intelligence features.'}
+            {description || 'This module is fully functional in the production version of AARA SMS. The demo preview showcases the enterprise dashboard structure and AI intelligence features.'}
           </p>
 
           {features.length > 0 && (

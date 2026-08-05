@@ -62,7 +62,7 @@ export default function Dashboard() {
         <Download size={15} />
         <span className="hidden sm:inline">Export</span>
       </button>
-      <button className="inline-flex items-center gap-2 px-4 py-2 text-sm font-semibold text-white bg-gradient-to-r from-blue-600 to-purple-600 rounded-xl shadow-md shadow-blue-200 hover:shadow-lg transition-all">
+      <button className="inline-flex items-center gap-2 px-4 py-2 text-sm font-semibold text-white bg-blue-500 rounded-sm shadow-md shadow-blue-200 hover:shadow-lg transition-all">
         <Plus size={15} />
         Add Student
       </button>

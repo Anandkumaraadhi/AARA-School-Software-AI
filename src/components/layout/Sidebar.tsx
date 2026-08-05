@@ -53,7 +53,7 @@ function MenuItemComponent({
             <>
               <span className="text-sm font-medium flex-1 text-left">{item.label}</span>
               {item.badge && (
-                <span className="text-[10px] font-semibold bg-gradient-to-r from-blue-500 to-purple-500 text-white px-1.5 py-0.5 rounded-full">
+                <span className="text-[10px] font-semibold bg-blue-100 text-blue-700 px-1.5 py-0.5 rounded-full">
                   {item.badge}
                 </span>
               )}
@@ -90,18 +90,22 @@ function MenuItemComponent({
   return (
     <NavLink
       to={item.path || '#'}
-      className={`flex items-center gap-3 px-3 py-2.5 rounded-xl transition-all duration-200 group
-        ${isActive 
-          ? 'bg-gradient-to-r from-blue-500 to-purple-500 text-white shadow-md shadow-blue-200' 
-          : 'text-slate-600 hover:bg-slate-50 hover:text-slate-900'}
-        ${collapsed ? 'justify-center' : ''}
-        ${level > 0 ? 'text-[13px]' : ''}
-      `}
+      className={`flex items-center gap-3 px-3 py-2.5 rounded-sm transition-all duration-200 group
+    ${isActive
+          ? 'bg-blue-500 text-white shadow-md'
+          : 'text-slate-600 hover:bg-slate-50 hover:text-slate-900'
+        }
+    ${collapsed ? 'justify-center' : ''}
+    ${level > 0 ? 'text-[13px]' : ''}
+  `}
     >
       {Icon && (
         <Icon
           size={level > 0 ? 16 : 20}
-          className={`flex-shrink-0 ${isActive ? 'text-white' : 'text-slate-400 group-hover:text-slate-600'}`}
+          className={`flex-shrink-0 ${isActive
+            ? 'text-white'
+            : 'text-slate-400 group-hover:text-slate-600'
+            }`}
         />
       )}
       {!collapsed && (
@@ -115,18 +119,26 @@ export default function Sidebar({ menuItems, collapsed, onClose, mobileOpen }: S
   const sidebarContent = (
     <div className="flex flex-col h-full">
       {/* Logo */}
-      <div className={`flex items-center gap-3 px-4 py-5 border-b border-slate-100 ${collapsed ? 'justify-center' : ''}`}>
-        <div className="w-10 h-10 rounded-xl bg-gradient-to-br from-blue-500 to-purple-600 flex items-center justify-center shadow-lg shadow-blue-200 flex-shrink-0">
-          <GraduationCap size={22} className="text-white" />
+      <div
+        className={`flex items-center justify-between px-4 py-3 border-b border-slate-100 ${collapsed ? "justify-center" : ""
+          }`}
+      >
+        <div className="flex flex-col items-center justify-center flex-1">
+          <img
+            src="./AARA-SMS.png"
+            alt="AARA School Management Software"
+            className="w-40 h-auto object-contain"
+          />
+          <p className="mt-1 text-[10px] text-slate-500 font-medium uppercase tracking-wider">
+            Learning Intelligence
+          </p>
         </div>
-        {!collapsed && (
-          <div className="flex-1 min-w-0">
-            <h1 className="text-lg font-bold text-slate-900 tracking-tight">AARA AI</h1>
-            <p className="text-[10px] text-slate-500 font-medium uppercase tracking-wider">Learning Intelligence</p>
-          </div>
-        )}
+
         {onClose && (
-          <button onClick={onClose} className="lg:hidden p-2 hover:bg-slate-100 rounded-lg">
+          <button
+            onClick={onClose}
+            className="lg:hidden p-2 rounded-lg hover:bg-slate-100"
+          >
             <X size={20} className="text-slate-500" />
           </button>
         )}

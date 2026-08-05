@@ -16,7 +16,7 @@ const mockUser: User = {
   email: 'admin@aaraai.edu',
   role: 'admin',
   roleDisplay: 'School Administrator',
-  academicYear: '2025-2026',
+  academicYear: '2026-2027',
   schoolName: 'Ganesha Public School',
   avatar: 'https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=100&h=100&fit=crop&crop=face',
 };

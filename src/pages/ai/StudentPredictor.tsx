@@ -164,7 +164,7 @@ export default function StudentPredictor() {
             <button
               type="submit"
               disabled={isAnalyzing}
-              className="w-full py-3 bg-gradient-to-r from-blue-600 to-purple-600 text-white font-semibold rounded-xl shadow-lg shadow-blue-200 hover:shadow-xl transition-all flex items-center justify-center gap-2 disabled:opacity-70"
+              className="w-full py-3 bg-blue-500 text-white font-semibold rounded-xl shadow-lg shadow-blue-200 hover:shadow-xl transition-all flex items-center justify-center gap-2 disabled:opacity-70"
             >
               {isAnalyzing ? (
                 <>
@@ -213,7 +213,7 @@ export default function StudentPredictor() {
                 <motion.div
                   animate={{ rotate: 360 }}
                   transition={{ duration: 2, repeat: Infinity, ease: 'linear' }}
-                  className="w-16 h-16 rounded-2xl bg-gradient-to-br from-blue-500 to-purple-600 flex items-center justify-center mb-4"
+                  className="w-16 h-16 rounded-2xl bg-blue-500 flex items-center justify-center mb-4"
                 >
                   <Brain size={30} className="text-white" />
                 </motion.div>
